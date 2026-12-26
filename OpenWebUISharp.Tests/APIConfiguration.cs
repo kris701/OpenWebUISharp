@@ -3,6 +3,6 @@
 	public static class APIConfiguration
 	{
 		public static string APIURL = "http://localhost:3030";
-		public static string APIKey = "sk-851bb19b657646aab5bd345184706a51";
+		public static string APIKey = "sk-19d5378fcd6943298b01b1f1754020ee";
 	}
 }

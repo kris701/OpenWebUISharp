@@ -59,7 +59,7 @@
 			var wrapper = new UsersWrapper(APIConfiguration.APIKey, APIConfiguration.APIURL);
 			var users = await wrapper.GetAll();
 			foreach (var user in users)
-				if (user.Name != "admin")
+				if (user.Role != "admin")
 					await wrapper.Delete(user.ID);
 		}
 	}

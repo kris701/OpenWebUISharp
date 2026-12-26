@@ -13,13 +13,6 @@ services:
                               - gpu
         environment:
             - ENV=dev
-        volumes:
-            - openwebuisharp-ollama:/root/.ollama
-            - openwebuisharp-open-webui:/app/backend/data
+            - WEBUI_AUTH=False
         container_name: openwebuisharp
         image: ghcr.io/open-webui/open-webui:ollama
-volumes:
-    openwebuisharp-ollama:
-        name: openwebuisharp-ollama
-    openwebuisharp-open-webui:
-        name: openwebuisharp-open-webui
